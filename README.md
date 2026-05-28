@@ -1,4 +1,4 @@
-# Hi, I'm Tharindu 👋
+# Hi, I'm Irushan 👋
 
 Computer Engineer & MSc Data Science student with experience in IoT systems, embedded electronics, and data-driven analytics.
 
